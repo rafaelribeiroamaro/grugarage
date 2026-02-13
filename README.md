@@ -1,20 +1,25 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
 
-# Run and deploy your AI Studio app
+# 🚀 Gru Garage - Guia de Publicação
 
-This contains everything you need to run your app locally.
+Este projeto está pronto para ser publicado no **GitHub** e **Vercel**.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1J0PcvWOsx1KTTnrl2qalGwZPJhjQDZ--
+## 1. No GitHub
+1. Crie um novo repositório (ex: `gru-garage`).
+2. Suba todos os arquivos deste projeto para o repositório.
 
-## Run Locally
+## 2. Na Vercel
+1. Faça login na [Vercel](https://vercel.com) com seu GitHub.
+2. Clique em **"Add New"** > **"Project"**.
+3. Importe o repositório que você acabou de criar.
+4. **IMPORTANTE (Configuração de Chave):** 
+   - Na seção "Environment Variables", adicione:
+     - **Key:** `API_KEY`
+     - **Value:** (Sua chave do Google Gemini API)
+5. Clique em **"Deploy"**.
 
-**Prerequisites:**  Node.js
+## 3. Acesso Administrativo
+- **URL:** `seusite.vercel.app/#admin`
+- **Usuário:** `Jon`
+- **Senha:** `Deus@2026`
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+O sistema fará o build automaticamente e fornecerá um link oficial gratuito.
